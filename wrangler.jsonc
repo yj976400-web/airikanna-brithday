@@ -1,0 +1,8 @@
+{
+  "name": "kanna-birthday",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "kanna", "database_id": "D1의 ID" }
+  ]
+}
