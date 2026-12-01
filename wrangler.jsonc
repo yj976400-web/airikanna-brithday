@@ -3,6 +3,6 @@
   "main": "worker.js",
   "compatibility_date": "2026-11-01",
   "d1_databases": [
-    { "binding": "DB", "database_name": "kanna", "database_id": "D1의 ID" }
+    { "binding": "DB", "database_name": "kanna", "database_id": "8b7b83cd-48f9-416f-a009-64b1ded6b651" }
   ]
 }
